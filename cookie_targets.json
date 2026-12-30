@@ -1,0 +1,45 @@
+{
+  "_comment": "Cấu hình file SharedPreferences & key cho từng package Roblox/Clone. Có thể thêm mới tùy ý.",
+  "default_patterns": [
+    {
+      "pref_file": "com.roblox.client.v2.playerprefs.xml",
+      "keys": ["ROBLOSECURITY", "RobloxCookie", "PlayerCookie", "Cookie", "_cookie"]
+    },
+    {
+      "pref_file": "RobloxPlayer.xml",
+      "keys": ["ROBLOSECURITY", "RobloxCookie", "PlayerCookie", "Cookie", "_cookie"]
+    }
+  ],
+  "packages": {
+    "com.roblox.client": {
+      "pref_file": "com.roblox.client.v2.playerprefs.xml",
+      "key": "ROBLOSECURITY",
+      "notes": "Roblox Global chính chủ"
+    },
+    "com.roblox.client.vnggames": {
+      "pref_file": "com.roblox.client.vnggames.v2.playerprefs.xml",
+      "key": "ROBLOSECURITY",
+      "notes": "Roblox VNG chính chủ"
+    },
+    "com.roblox.clu.deltavng": {
+      "pref_file": "com.roblox.clu.deltavng_preferences.xml",
+      "key": "ROBLOSECURITY",
+      "notes": "Clone Delta VNG"
+    },
+    "com.roblox.clu.deltaqute": {
+      "pref_file": "com.roblox.clu.deltaqute_preferences.xml",
+      "key": "ROBLOSECURITY",
+      "notes": "Clone Delta Qute"
+    },
+    "com.roblox.arceusx": {
+      "pref_file": "com.roblox.arceusx_preferences.xml",
+      "key": "ROBLOSECURITY",
+      "notes": "Arceus X"
+    },
+    "com.roblox.codex": {
+      "pref_file": "com.roblox.codex_preferences.xml",
+      "key": "ROBLOSECURITY",
+      "notes": "Codex"
+    }
+  }
+}

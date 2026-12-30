@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Tool runtime directories
+cookies/*
+!cookies/.gitkeep
+downloads/*
+!downloads/.gitkeep
+backups/*
+!backups/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# APK / Split APK files
+*.apk
+*.apks
+*.xapk
+
+# Environment & local overrides
+.env
+.venv/
+venv/

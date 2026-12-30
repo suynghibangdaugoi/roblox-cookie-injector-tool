@@ -1,0 +1,30 @@
+{
+  "default_cookie_file": "cookies/default.txt",
+  "default_place_id": "2753915549",
+  "default_game_name": "Blox Fruits",
+  "watchdog_interval_seconds": 2,
+  "relaunch_cooldown_seconds": 10,
+  "download_threads": 4,
+  "chunk_size_bytes": 1048576,
+  "termux_tmp_dir": "/data/local/tmp/rci_tool",
+  "paths": {
+    "links_file": "links/predefined_links.json",
+    "cookie_targets_file": "cookie_targets.json",
+    "cookies_dir": "cookies",
+    "downloads_dir": "downloads",
+    "backups_dir": "backups",
+    "logs_dir": "logs"
+  },
+  "scan_keywords": [
+    "roblox",
+    "clone",
+    "arceus",
+    "codex",
+    "detal",
+    "delta",
+    "qute",
+    "vng"
+  ],
+  "gofile_wt": "4fd6sg89d7s6",
+  "log_level": "INFO"
+}
